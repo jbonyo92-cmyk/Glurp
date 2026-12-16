@@ -1,0 +1,9 @@
+.env
+.env.*
+*.key
+*.pem
+*.keypair
+id.json
+wallet*.json
+node_modules/
+.DS_Store
